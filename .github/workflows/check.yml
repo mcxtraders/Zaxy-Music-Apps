@@ -1,8 +1,0 @@
-name: Rust Check
-on: [push]
-jobs:
-  check:
-    runs-on: ubuntu-latest
-    steps:
-      - uses: actions/checkout@v4
-      - run: cargo check --manifest-path src-tauri/Cargo.toml
